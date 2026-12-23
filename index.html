@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Task Manager</h1>
+      <p class="subtitle">Organize your daily tasks cleanly and efficiently</p>
+    </header>
+
+    <!-- Add Task Form -->
+    <form id="task-form" class="task-form" novalidate>
+      <div class="input-group">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Add a new task..."
+          maxlength="120"
+          aria-label="Task title"
+          required
+        />
+        <select id="task-priority" aria-label="Task priority">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Add</button>
+      </div>
+      <p id="form-error" class="error-message" role="alert" hidden></p>
+    </form>
+
+    <!-- Filter & Stats Bar -->
+    <section class="controls-bar" aria-label="Task controls">
+      <div class="filters" role="tablist" aria-label="Filter tasks">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="active">Active</button>
+        <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <div class="stats">
+        <span id="task-count">0 tasks remaining</span>
+        <button type="button" id="clear-completed" class="btn-link" hidden>
+          Clear completed
+        </button>
+      </div>
+    </section>
+
+    <!-- Task List -->
+    <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="empty-state" hidden>
+      <p>No tasks to display. Add a task above to get started!</p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
