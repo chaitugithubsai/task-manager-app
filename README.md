@@ -20,3 +20,8 @@ A lightweight, responsive Task Manager web application built to help users manag
 1. Clone or download this repository:
    ```bash
    git clone https://github.com/YOUR_USERNAME/task-manager-app.git
+## Live Demo
+👉 [View Live App](https://chaitugithubsai.github.io/task-manager-app/)
+
+## Screenshot
+![Task Manager App Screenshot](./screenshot.png)
