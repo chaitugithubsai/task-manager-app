@@ -24,4 +24,4 @@ A lightweight, responsive Task Manager web application built to help users manag
 👉 [View Live App](https://chaitugithubsai.github.io/task-manager-app/)
 
 ## Screenshot
-![Task Manager App Screenshot](./screenshot.png)
+!![Task Manager App Screenshot](./screenshot.jpg)
